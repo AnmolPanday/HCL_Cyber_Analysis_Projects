@@ -1,0 +1,10 @@
+MALWARE ANALYSIS TRAINING SAMPLE
+
+Project: HCL Cyber Analysis Training
+Sample ID: SAMPLE-01
+File Type: Text
+Purpose: Educational analysis only
+
+This is a harmless training file.
+It does not contain malware or executable code.
+

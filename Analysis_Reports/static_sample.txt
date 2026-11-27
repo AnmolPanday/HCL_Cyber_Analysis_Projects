@@ -1,0 +1,18 @@
+HCL MALWARE ANALYSIS TRAINING
+
+Sample ID: STATIC-01
+
+This is a harmless educational sample.
+
+Simulated observations:
+Unknown application requested network access.
+Unexpected file modification was reported.
+Unusual process activity was reported.
+
+Training keywords:
+network
+process
+file modification
+suspicious activity
+
+No executable code is included.

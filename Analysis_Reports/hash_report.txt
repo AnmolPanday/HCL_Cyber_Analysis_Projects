@@ -1,0 +1,10 @@
+HCL MALWARE ANALYSIS PROJECT
+
+Sample Name: training_sample.txt
+Analysis Type: SHA-256 Hash Calculation
+Algorithm: SHA-256
+Result:  38B1669E6EF8659F763F4CA3E019E41CAFA31BDB457ABE4349DF519B730CDAF6
+
+Conclusion:
+The SHA-256 hash provides a digital
+fingerprint of the sample file.

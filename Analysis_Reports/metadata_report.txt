@@ -1,0 +1,21 @@
+HCL MALWARE ANALYSIS PROJECT
+
+STEP 4: FILE METADATA ANALYSIS
+
+Sample Name: training_sample.txt
+File Extension: .txt
+File Type: Text Document
+File Size: 241 bytes
+Creation Time: 11/23/2026 6:39:36 PM
+Last Modified: 11/23/2026 6:59:36 PM
+
+Analysis Method:
+Windows File Properties and Terminal.
+
+Observation:
+The sample is a harmless text file.
+Its metadata was successfully inspected.
+
+Conclusion:
+File metadata provides useful information
+for identifying and investigating files.
